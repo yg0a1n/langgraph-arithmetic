@@ -1,0 +1,27 @@
+{
+  "name": "langgraph-arithmetic",
+  "version": "0.0.1",
+  "description": "A starter template for creating a LangGraph workflow.",
+  "main": "agent.ts",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node dist/agent.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.4",
+    "@langchain/core": "^0.3.59",
+    "@langchain/langgraph": "^0.3.3",
+    "@langchain/openai": "^0.5.13",
+    "hono": "^4.7.11",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@tsconfig/recommended": "^1.0.10",
+    "@types/node": "^20.11.30",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3"
+  }
+}
